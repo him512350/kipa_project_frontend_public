@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+    overflow-y: scroll;
+}
+
+* {
+    font-family: roboto, sans-serif;
+}
